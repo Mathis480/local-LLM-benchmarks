@@ -1,0 +1,88 @@
+[qwen4-balanced r0] m01  OK  44.9s 1370 tok  erwartet 4571, bekommen 4571
+[qwen4-balanced r0] m02  OK  47.2s 1465 tok  erwartet 115, bekommen 115
+[qwen4-balanced r0] m03  OK  26.9s 696 tok  erwartet 1430, bekommen 1430
+[qwen4-balanced r0] m04  OK  27.2s 854 tok  erwartet 213, bekommen 213
+[qwen4-balanced r0] m05  OK  16.1s 458 tok  erwartet 91/216, bekommen 91/216
+[qwen4-balanced r0] m06  OK  21.5s 583 tok  erwartet 36, bekommen 36
+[qwen4-balanced r0] m07  OK  37.4s 1141 tok  erwartet 649, bekommen 649
+[qwen4-balanced r0] m08  OK  117.2s 3428 tok  erwartet 35429/100, bekommen 354,29
+[qwen4-balanced r0] m09  OK  23.1s 672 tok  erwartet 505, bekommen 505
+[qwen4-balanced r0] m10  NEIN 21.1s 617 tok  keine Zahl: '22,5 Flächeneinheiten'
+[qwen4-balanced r0] m11  OK  15.1s 379 tok  erwartet 126, bekommen 126
+[qwen4-balanced r0] m12  OK  118.5s 3882 tok  erwartet 76127, bekommen 76127
+[qwen4-balanced r0] m13  OK  24.9s 751 tok  erwartet '11:25', bekommen '11:25'
+[qwen4-balanced r0] m14  OK  20.2s 533 tok  erwartet 147/10, bekommen 14.7
+[qwen4-balanced r0] m15  OK  66.1s 2023 tok  erwartet 494, bekommen 494
+[qwen4-balanced r0] l01  NEIN 32.2s 906 tok  erwartet 'SRSR', bekommen 'SKSK'
+[qwen4-balanced r0] l02  OK  42.6s 1166 tok  erwartet 'Clara,Anna,Emma,David,Ben', bekommen 'Clara,Anna,Emma,David,Ben'
+[qwen4-balanced r0] l03  OK  67.3s 1842 tok  erwartet 'Italiener', bekommen 'Italiener'
+[qwen4-balanced r0] c01  OK  27.8s 795 tok  alle Tests bestanden
+[qwen4-balanced r0] c02  OK  32.5s 854 tok  alle Tests bestanden
+[qwen4-balanced r0] c03  OK  410.3s 10214 tok  alle Tests bestanden
+[qwen4-balanced r0] c04  OK  36.9s 985 tok  alle Tests bestanden
+[qwen4-balanced r0] c05  OK  41.6s 1074 tok  alle Tests bestanden
+[qwen4-balanced r0] c06  NEIN 515.8s 13523 tok  AssertionError
+[qwen4-balanced r0] c07  OK  93.0s 2519 tok  alle Tests bestanden
+[qwen4-balanced r0] c08  OK  114.1s 2940 tok  alle Tests bestanden
+[qwen4-balanced r0] c09  OK  11.5s 264 tok  alle Tests bestanden
+[qwen4-balanced r0] c10  OK  58.6s 1567 tok  alle Tests bestanden
+[qwen4-balanced r0] c11  NEIN 124.9s 2987 tok  AssertionError
+[qwen4-balanced r0] c12  NEIN 611.7s 14057 tok  ValueError: nicht kanonisch: Lauflaenge 1 nach 3
+[qwen4-balanced r0] i01  OK  18.2s 429 tok  3 Sätze, Enden ['!', '!', '!'], Rest ''
+[qwen4-balanced r0] i02  OK  8.6s 231 tok  {"titel": "Sinfonie Nr. 9 d-Moll op. 125 \"Chorphantasie\"", "jahr": 1824, "tags": ["Symph
+[qwen4-balanced r0] i03  OK  5.5s 153 tok  ['Amsterdam', 'Berlin', 'Brüssel', 'Kopenhagen', 'Lissabon']
+[qwen4-balanced r0] i04  OK  19.5s 413 tok  Anfangsbuchstaben 'TRIER'
+[qwen4-balanced r0] i05  OK  28.5s 762 tok  39 Wörter, klein=True
+[qwen4-balanced r0] i06  NEIN 482.3s 11459 tok  {'a': 2, 'e': 3, 'i': 2, 'o': 2, 'u': 2}
+[qwen4-balanced r0] i07  OK  9.3s 249 tok  Kopf ['Land', 'Hauptstadt', 'Einwohner']
+[qwen4-balanced r0] i08  OK  30.7s 911 tok  206 Zeichen
+[qwen4-balanced r0] t01  OK  3.8s 68 tok  [('get_weather', {'city': 'Trier', 'day': 'morgen', 'unit': 'fahrenheit'})]
+[qwen4-balanced r0] t02  OK  3.6s 59 tok  [('convert_currency', {'from': 'CHF', 'to': 'EUR', 'amount': 250})]
+[qwen4-balanced r0] t03  OK  5.5s 114 tok  [('create_event', {'title': 'Rücksprache Gutachten', 'date': '2027-02-03', 'start': '14:30
+[qwen4-balanced r0] t04  OK  2.8s 32 tok  calls=[], text='391'
+[qwen4-balanced r0] t05  OK  5.6s 128 tok  [('get_weather', {'city': 'Hamburg', 'day': 'heute', 'unit': 'celsius'}), ('get_weather', 
+[qwen4-balanced r0] t06  NEIN 12.5s 299 tok  217,20 Franken ergeben zum Kurs von 1,0656 **231,45 Euro** (gerechnet: 217,20 + 217,20 × 0
+[qwen4-balanced r1] m01  OK  47.7s 1464 tok  erwartet 4571, bekommen 4571
+[qwen4-balanced r1] m02  OK  86.7s 2675 tok  erwartet 115, bekommen 115
+[qwen4-balanced r1] m03  OK  27.7s 692 tok  erwartet 1430, bekommen 1430
+[qwen4-balanced r1] m04  OK  27.8s 873 tok  erwartet 213, bekommen 213
+[qwen4-balanced r1] m05  OK  15.0s 425 tok  erwartet 91/216, bekommen 91/216
+[qwen4-balanced r1] m06  OK  25.4s 658 tok  erwartet 36, bekommen 36
+[qwen4-balanced r1] m07  OK  40.9s 1216 tok  erwartet 649, bekommen 649
+[qwen4-balanced r1] m08  OK  96.2s 2845 tok  erwartet 35429/100, bekommen 354,29
+[qwen4-balanced r1] m09  OK  25.4s 743 tok  erwartet 505, bekommen 505
+[qwen4-balanced r1] m10  OK  18.3s 509 tok  erwartet 45/2, bekommen 22,5
+[qwen4-balanced r1] m11  OK  15.3s 396 tok  erwartet 126, bekommen 126
+[qwen4-balanced r1] m12  OK  124.9s 4096 tok  erwartet 76127, bekommen 76127
+[qwen4-balanced r1] m13  OK  21.5s 657 tok  erwartet '11:25', bekommen '11:25'
+[qwen4-balanced r1] m14  OK  20.8s 563 tok  erwartet 147/10, bekommen 14.7
+[qwen4-balanced r1] m15  OK  74.1s 2296 tok  erwartet 494, bekommen 494
+[qwen4-balanced r1] l01  NEIN 28.9s 766 tok  erwartet 'SRSR', bekommen 'SKSK'
+[qwen4-balanced r1] l02  OK  32.6s 885 tok  erwartet 'Clara,Anna,Emma,David,Ben', bekommen 'Clara,Anna,Emma,David,Ben'
+[qwen4-balanced r1] l03  OK  49.1s 1389 tok  erwartet 'Italiener', bekommen 'Italiener'
+[qwen4-balanced r1] c01  OK  11.3s 330 tok  alle Tests bestanden
+[qwen4-balanced r1] c02  OK  21.8s 569 tok  alle Tests bestanden
+[qwen4-balanced r1] c03  OK  225.0s 5667 tok  alle Tests bestanden
+[qwen4-balanced r1] c04  OK  50.1s 1355 tok  alle Tests bestanden
+[qwen4-balanced r1] c05  OK  52.5s 1329 tok  alle Tests bestanden
+[qwen4-balanced r1] c06  NEIN 539.5s 13340 tok  AssertionError
+[qwen4-balanced r1] c07  OK  152.5s 4135 tok  alle Tests bestanden
+[qwen4-balanced r1] c08  OK  114.5s 2879 tok  alle Tests bestanden
+[qwen4-balanced r1] c09  OK  27.0s 744 tok  alle Tests bestanden
+[qwen4-balanced r1] c10  OK  105.6s 2826 tok  alle Tests bestanden
+[qwen4-balanced r1] c11  OK  105.8s 2538 tok  alle Tests bestanden
+[qwen4-balanced r1] c12  OK  402.1s 8258 tok  alle Tests bestanden
+[qwen4-balanced r1] i01  OK  16.6s 316 tok  3 Sätze, Enden ['!', '!', '!'], Rest ''
+[qwen4-balanced r1] i02  OK  7.0s 132 tok  {"titel": "Sinfonie Nr. 9 d-Moll op. 125 „Chorsinfonie\"", "jahr": 1824, "tags": ["klassis
+[qwen4-balanced r1] i03  OK  12.9s 255 tok  ['Amsterdam', 'Athen', 'Berlin', 'Bern', 'Brüssel']
+[qwen4-balanced r1] i04  OK  36.0s 636 tok  Anfangsbuchstaben 'TRIER'
+[qwen4-balanced r1] i05  OK  53.7s 1102 tok  38 Wörter, klein=True
+[qwen4-balanced r1] i06  NEIN 678.6s 12322 tok  {'a': 4, 'e': 4, 'i': 3, 'o': 5, 'u': 4}
+[qwen4-balanced r1] i07  OK  15.9s 344 tok  Kopf ['Land', 'Hauptstadt', 'Einwohner']
+[qwen4-balanced r1] i08  OK  51.0s 1372 tok  218 Zeichen
+[qwen4-balanced r1] t01  OK  4.4s 67 tok  [('get_weather', {'city': 'Trier', 'day': 'morgen', 'unit': 'fahrenheit'})]
+[qwen4-balanced r1] t02  OK  3.6s 54 tok  [('convert_currency', {'from': 'CHF', 'to': 'EUR', 'amount': 250})]
+[qwen4-balanced r1] t03  OK  7.1s 147 tok  [('create_event', {'title': 'Rücksprache Gutachten', 'date': '2027-02-03', 'start': '14:30
+[qwen4-balanced r1] t04  OK  2.1s 9 tok  calls=[], text='391'
+[qwen4-balanced r1] t05  OK  6.2s 135 tok  [('get_weather', {'city': 'Hamburg', 'day': 'heute', 'unit': 'celsius'}), ('get_weather', 
+[qwen4-balanced r1] t06  OK  9.1s 192 tok  217,20 Franken × 1,0656 = **231,45 Euro** (217,20 + 217,20 × 0,0656 = 231,4483). Und das W

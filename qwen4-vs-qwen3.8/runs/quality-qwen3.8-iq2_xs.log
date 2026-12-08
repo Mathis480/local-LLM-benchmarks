@@ -1,0 +1,88 @@
+[qwen3.8-flash-next-iq2_xs r0] m01  OK  13.0s 783 tok  erwartet 4571, bekommen 4571
+[qwen3.8-flash-next-iq2_xs r0] m02  OK  18.3s 1384 tok  erwartet 115, bekommen 115
+[qwen3.8-flash-next-iq2_xs r0] m03  OK  8.4s 452 tok  erwartet 1430, bekommen 1430
+[qwen3.8-flash-next-iq2_xs r0] m04  OK  9.7s 582 tok  erwartet 213, bekommen 213
+[qwen3.8-flash-next-iq2_xs r0] m05  OK  7.8s 443 tok  erwartet 91/216, bekommen 91/216
+[qwen3.8-flash-next-iq2_xs r0] m06  OK  154.5s 8614 tok  erwartet 36, bekommen 36
+[qwen3.8-flash-next-iq2_xs r0] m07  OK  19.4s 1272 tok  erwartet 649, bekommen 649
+[qwen3.8-flash-next-iq2_xs r0] m08  OK  177.4s 12318 tok  erwartet 35429/100, bekommen 354.29
+[qwen3.8-flash-next-iq2_xs r0] m09  OK  8.4s 523 tok  erwartet 505, bekommen 505
+[qwen3.8-flash-next-iq2_xs r0] m10  OK  6.5s 334 tok  erwartet 45/2, bekommen 45/2
+[qwen3.8-flash-next-iq2_xs r0] m11  OK  9.4s 483 tok  erwartet 126, bekommen 126
+[qwen3.8-flash-next-iq2_xs r0] m12  OK  5.6s 305 tok  erwartet 76127, bekommen 76127
+[qwen3.8-flash-next-iq2_xs r0] m13  NEIN 7.1s 391 tok  erwartet '11:25', bekommen '11:35'
+[qwen3.8-flash-next-iq2_xs r0] m14  OK  7.3s 378 tok  erwartet 147/10, bekommen 14.7
+[qwen3.8-flash-next-iq2_xs r0] m15  OK  24.6s 1599 tok  erwartet 494, bekommen 494
+[qwen3.8-flash-next-iq2_xs r0] l01  OK  14.8s 781 tok  erwartet 'SRSR', bekommen 'SRSR'
+[qwen3.8-flash-next-iq2_xs r0] l02  OK  40.1s 2240 tok  erwartet 'Clara,Anna,Emma,David,Ben', bekommen 'Clara,Anna,Emma,David,Ben'
+[qwen3.8-flash-next-iq2_xs r0] l03  OK  23.5s 1322 tok  erwartet 'Italiener', bekommen 'Italiener'
+[qwen3.8-flash-next-iq2_xs r0] c01  OK  10.9s 683 tok  alle Tests bestanden
+[qwen3.8-flash-next-iq2_xs r0] c02  OK  18.8s 1086 tok  alle Tests bestanden
+[qwen3.8-flash-next-iq2_xs r0] c03  OK  224.0s 12857 tok  alle Tests bestanden
+[qwen3.8-flash-next-iq2_xs r0] c04  OK  43.0s 2521 tok  alle Tests bestanden
+[qwen3.8-flash-next-iq2_xs r0] c05  OK  46.9s 2362 tok  alle Tests bestanden
+[qwen3.8-flash-next-iq2_xs r0] c06  NEIN 234.2s 12562 tok  AssertionError
+[qwen3.8-flash-next-iq2_xs r0] c07  OK  246.5s 12869 tok  alle Tests bestanden
+[qwen3.8-flash-next-iq2_xs r0] c08  NEIN 94.5s 5076 tok  AssertionError
+[qwen3.8-flash-next-iq2_xs r0] c09  OK  22.3s 1203 tok  alle Tests bestanden
+[qwen3.8-flash-next-iq2_xs r0] c10  OK  144.0s 7815 tok  alle Tests bestanden
+[qwen3.8-flash-next-iq2_xs r0] c11  OK  251.1s 12421 tok  alle Tests bestanden
+[qwen3.8-flash-next-iq2_xs r0] c12  NEIN 254.5s 12533 tok  AssertionError
+[qwen3.8-flash-next-iq2_xs r0] i01  OK  6.2s 311 tok  3 Sätze, Enden ['!', '!', '!'], Rest ''
+[qwen3.8-flash-next-iq2_xs r0] i02  OK  4.3s 227 tok  {"titel": "Sinfonie Nr. 9", "jahr": 1824, "tags": ["Klassik", "Chorwerk", "Freude"]}
+[qwen3.8-flash-next-iq2_xs r0] i03  OK  11.8s 609 tok  ['Amsterdam', 'Athen', 'Berlin', 'Bern', 'Bratislava']
+[qwen3.8-flash-next-iq2_xs r0] i04  OK  6.8s 338 tok  Anfangsbuchstaben 'TRIER'
+[qwen3.8-flash-next-iq2_xs r0] i05  OK  39.0s 2821 tok  40 Wörter, klein=True
+[qwen3.8-flash-next-iq2_xs r0] i06  OK  108.3s 6089 tok  {'a': 2, 'e': 2, 'i': 2, 'o': 2, 'u': 2}
+[qwen3.8-flash-next-iq2_xs r0] i07  OK  7.6s 454 tok  Kopf ['Land', 'Hauptstadt', 'Einwohner']
+[qwen3.8-flash-next-iq2_xs r0] i08  OK  37.6s 2908 tok  193 Zeichen
+[qwen3.8-flash-next-iq2_xs r0] t01  OK  2.5s 87 tok  [('get_weather', {'city': 'Trier', 'day': 'morgen', 'unit': 'fahrenheit'})]
+[qwen3.8-flash-next-iq2_xs r0] t02  OK  2.3s 79 tok  [('convert_currency', {'from': 'CHF', 'to': 'EUR', 'amount': 250})]
+[qwen3.8-flash-next-iq2_xs r0] t03  NEIN 3.7s 162 tok  [('create_event', {'title': 'Rücksprache Gutachten', 'date': '2027-02-03', 'start': '15:30
+[qwen3.8-flash-next-iq2_xs r0] t04  OK  2.1s 50 tok  calls=[], text='391'
+[qwen3.8-flash-next-iq2_xs r0] t05  OK  3.7s 176 tok  [('get_weather', {'city': 'Hamburg', 'day': 'heute', 'unit': 'celsius'}), ('get_weather', 
+[qwen3.8-flash-next-iq2_xs r0] t06  OK  3.0s 159 tok  217,20 CHF entsprechen zum selben Kurs (1,0656) rund **231,45 Euro** – und morgen in Trier
+[qwen3.8-flash-next-iq2_xs r1] m01  OK  87.5s 5349 tok  erwartet 4571, bekommen 4571
+[qwen3.8-flash-next-iq2_xs r1] m02  OK  59.4s 4259 tok  erwartet 115, bekommen 115
+[qwen3.8-flash-next-iq2_xs r1] m03  OK  7.6s 403 tok  erwartet 1430, bekommen 1430
+[qwen3.8-flash-next-iq2_xs r1] m04  OK  17.2s 992 tok  erwartet 213, bekommen 213
+[qwen3.8-flash-next-iq2_xs r1] m05  OK  9.4s 515 tok  erwartet 91/216, bekommen 91/216
+[qwen3.8-flash-next-iq2_xs r1] m06  OK  58.3s 3246 tok  erwartet 36, bekommen 36
+[qwen3.8-flash-next-iq2_xs r1] m07  OK  17.5s 1076 tok  erwartet 649, bekommen 649
+[qwen3.8-flash-next-iq2_xs r1] m08  OK  128.7s 12318 tok  erwartet 35429/100, bekommen 354,29
+[qwen3.8-flash-next-iq2_xs r1] m09  OK  8.5s 518 tok  erwartet 505, bekommen 505
+[qwen3.8-flash-next-iq2_xs r1] m10  OK  7.0s 387 tok  erwartet 45/2, bekommen 45/2
+[qwen3.8-flash-next-iq2_xs r1] m11  OK  6.8s 342 tok  erwartet 126, bekommen 126
+[qwen3.8-flash-next-iq2_xs r1] m12  OK  37.4s 2924 tok  erwartet 76127, bekommen 76127
+[qwen3.8-flash-next-iq2_xs r1] m13  OK  8.4s 518 tok  erwartet '11:25', bekommen '11:25'
+[qwen3.8-flash-next-iq2_xs r1] m14  NEIN 8.9s 483 tok  erwartet 147/10, bekommen 13.7
+[qwen3.8-flash-next-iq2_xs r1] m15  OK  23.7s 1538 tok  erwartet 494, bekommen 494
+[qwen3.8-flash-next-iq2_xs r1] l01  OK  33.0s 1696 tok  erwartet 'SRSR', bekommen 'SRSR'
+[qwen3.8-flash-next-iq2_xs r1] l02  OK  16.4s 922 tok  erwartet 'Clara,Anna,Emma,David,Ben', bekommen 'Clara,Anna,Emma,David,Ben'
+[qwen3.8-flash-next-iq2_xs r1] l03  OK  55.0s 3134 tok  erwartet 'Italiener', bekommen 'Italiener'
+[qwen3.8-flash-next-iq2_xs r1] c01  OK  8.0s 481 tok  alle Tests bestanden
+[qwen3.8-flash-next-iq2_xs r1] c02  OK  23.6s 1263 tok  alle Tests bestanden
+[qwen3.8-flash-next-iq2_xs r1] c03  NEIN 228.9s 12751 tok  ValueError: invalid date
+[qwen3.8-flash-next-iq2_xs r1] c04  OK  21.3s 1208 tok  alle Tests bestanden
+[qwen3.8-flash-next-iq2_xs r1] c05  OK  30.4s 1769 tok  alle Tests bestanden
+[qwen3.8-flash-next-iq2_xs r1] c06  NEIN 231.1s 12715 tok  AssertionError
+[qwen3.8-flash-next-iq2_xs r1] c07  OK  245.3s 12921 tok  alle Tests bestanden
+[qwen3.8-flash-next-iq2_xs r1] c08  OK  167.6s 9383 tok  alle Tests bestanden
+[qwen3.8-flash-next-iq2_xs r1] c09  OK  10.7s 607 tok  alle Tests bestanden
+[qwen3.8-flash-next-iq2_xs r1] c10  OK  110.0s 6111 tok  alle Tests bestanden
+[qwen3.8-flash-next-iq2_xs r1] c11  OK  247.1s 12440 tok  alle Tests bestanden
+[qwen3.8-flash-next-iq2_xs r1] c12  OK  255.5s 12666 tok  alle Tests bestanden
+[qwen3.8-flash-next-iq2_xs r1] i01  OK  7.9s 387 tok  3 Sätze, Enden ['!', '!', '!'], Rest ''
+[qwen3.8-flash-next-iq2_xs r1] i02  OK  5.2s 287 tok  {"titel": "Sinfonie Nr. 9", "jahr": 1824, "tags": ["Chorwerk", "Ode an die Freude", "Roman
+[qwen3.8-flash-next-iq2_xs r1] i03  OK  13.1s 702 tok  ['Amsterdam', 'Athen', 'Berlin', 'Bern', 'Bratislava']
+[qwen3.8-flash-next-iq2_xs r1] i04  OK  6.1s 312 tok  Anfangsbuchstaben 'TRIER'
+[qwen3.8-flash-next-iq2_xs r1] i05  NEIN 13.9s 860 tok  26 Wörter, klein=True
+[qwen3.8-flash-next-iq2_xs r1] i06  OK  224.2s 12318 tok  {'a': 2, 'e': 2, 'i': 2, 'o': 2, 'u': 2}
+[qwen3.8-flash-next-iq2_xs r1] i07  OK  3.8s 187 tok  Kopf ['Land', 'Hauptstadt', 'Einwohner']
+[qwen3.8-flash-next-iq2_xs r1] i08  OK  20.9s 1537 tok  180 Zeichen
+[qwen3.8-flash-next-iq2_xs r1] t01  OK  1.7s 88 tok  [('get_weather', {'city': 'Trier', 'day': 'morgen', 'unit': 'fahrenheit'})]
+[qwen3.8-flash-next-iq2_xs r1] t02  OK  2.3s 118 tok  [('convert_currency', {'from': 'CHF', 'to': 'EUR', 'amount': 250})]
+[qwen3.8-flash-next-iq2_xs r1] t03  NEIN 2.5s 141 tok  [('create_event', {'title': 'Rücksprache Gutachten', 'date': '2027-02-03', 'start': '15:00
+[qwen3.8-flash-next-iq2_xs r1] t04  OK  1.0s 35 tok  calls=[], text='391'
+[qwen3.8-flash-next-iq2_xs r1] t05  OK  2.8s 172 tok  [('get_weather', {'city': 'Hamburg', 'day': 'heute', 'unit': 'celsius'}), ('get_weather', 
+[qwen3.8-flash-next-iq2_xs r1] t06  NEIN 5.0s 315 tok  Bei demselben Kurs sind 217,20 Franken etwa **231,45 Euro**; morgen in Trier ist es regner

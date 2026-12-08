@@ -1,0 +1,88 @@
+[qwen4-compact r0] m01  NEIN 9.9s 631 tok  erwartet 4571, bekommen 4565
+[qwen4-compact r0] m02  NEIN 232.4s 12512 tok  keine Zahl: None
+[qwen4-compact r0] m03  OK  21.5s 1024 tok  erwartet 1430, bekommen 1430
+[qwen4-compact r0] m04  OK  20.9s 1245 tok  erwartet 213, bekommen 213
+[qwen4-compact r0] m05  OK  7.6s 420 tok  erwartet 91/216, bekommen 91/216
+[qwen4-compact r0] m06  OK  12.6s 658 tok  erwartet 36, bekommen 36
+[qwen4-compact r0] m07  OK  20.2s 1179 tok  erwartet 649, bekommen 649
+[qwen4-compact r0] m08  NEIN 305.2s 12606 tok  erwartet 35429/100, bekommen 348,96
+[qwen4-compact r0] m09  NEIN 16.7s 1002 tok  erwartet 505, bekommen 465
+[qwen4-compact r0] m10  OK  91.8s 4820 tok  erwartet 45/2, bekommen 22,5
+[qwen4-compact r0] m11  OK  18.3s 910 tok  erwartet 126, bekommen 126
+[qwen4-compact r0] m12  OK  343.0s 13676 tok  erwartet 76127, bekommen 76127
+[qwen4-compact r0] m13  NEIN 40.6s 1411 tok  erwartet '11:25', bekommen '11:32'
+[qwen4-compact r0] m14  NEIN 15.3s 544 tok  erwartet 147/10, bekommen 9.7
+[qwen4-compact r0] m15  OK  355.1s 12386 tok  erwartet 494, bekommen 494
+[qwen4-compact r0] l01  OK  30.4s 1021 tok  erwartet 'SRSR', bekommen 'SRSR'
+[qwen4-compact r0] l02  OK  36.1s 1539 tok  erwartet 'Clara,Anna,Emma,David,Ben', bekommen 'Clara,Anna,Emma,David,Ben'
+[qwen4-compact r0] l03  OK  23.5s 1175 tok  erwartet 'Italiener', bekommen 'Italiener'
+[qwen4-compact r0] c01  OK  12.6s 727 tok  alle Tests bestanden
+[qwen4-compact r0] c02  NEIN 26.6s 1303 tok  SyntaxError: closing parenthesis ')' does not match opening parenthesis '['
+[qwen4-compact r0] c03  NEIN 234.7s 11520 tok  SyntaxError: unterminated string literal (detected at line 28)
+[qwen4-compact r0] c04  NEIN 35.9s 1699 tok  AttributeError: 'collections.OrderedDict' object has no attribute 'move_to_front'. Did you
+[qwen4-compact r0] c05  NEIN 31.9s 1529 tok  SyntaxError: closing parenthesis ')' does not match opening parenthesis '['
+[qwen4-compact r0] c06  NEIN 237.9s 12490 tok  AssertionError
+[qwen4-compact r0] c07  NEIN 279.0s 13009 tok  SyntaxError: unterminated string literal (detected at line 99)
+[qwen4-compact r0] c08  OK  72.7s 3754 tok  alle Tests bestanden
+[qwen4-compact r0] c09  OK  32.8s 1656 tok  alle Tests bestanden
+[qwen4-compact r0] c10  NEIN 51.7s 2779 tok  SyntaxError: closing parenthesis ')' does not match opening parenthesis '['
+[qwen4-compact r0] c11  OK  305.4s 12804 tok  alle Tests bestanden
+[qwen4-compact r0] c12  NEIN 260.9s 12829 tok  AssertionError
+[qwen4-compact r0] i01  NEIN 26.0s 1067 tok  14 Sätze, Enden ['!', '!', '?', '!', '!', '!', '!', '.', '.', '.', '?', '!', '!', '.'], Re
+[qwen4-compact r0] i02  NEIN 2.8s 134 tok  kein JSON: Expecting ',' delimiter: line 1 column 124 (char 123)
+[qwen4-compact r0] i03  OK  6.4s 284 tok  ['Amsterdam', 'Berlin', 'Bern', 'Brüssel', 'Budapest']
+[qwen4-compact r0] i04  NEIN 304.4s 12384 tok  Anfangsbuchstaben 'T'
+[qwen4-compact r0] i05  NEIN 15.3s 751 tok  36 Wörter, klein=False
+[qwen4-compact r0] i06  NEIN 379.6s 16384 tok  {'a': 608, 'e': 600, 'i': 512, 'o': 409, 'u': 581}
+[qwen4-compact r0] i07  OK  12.2s 418 tok  Kopf ['Land', 'Hauptstadt', 'Einwohner']
+[qwen4-compact r0] i08  OK  42.9s 1607 tok  203 Zeichen
+[qwen4-compact r0] t01  OK  3.6s 75 tok  [('get_weather', {'city': 'Trier', 'day': 'morgen', 'unit': 'fahrenheit'})]
+[qwen4-compact r0] t02  OK  3.1s 58 tok  [('convert_currency', {'from': 'CHF', 'to': 'EUR', 'amount': 250})]
+[qwen4-compact r0] t03  OK  23.9s 774 tok  [('create_event', {'start': '14:30', 'title': 'Rücksprache Gutachten', 'date': '2027-02-03
+[qwen4-compact r0] t04  OK  2.1s 16 tok  calls=[], text='17 × 23 = 391'
+[qwen4-compact r0] t05  OK  5.0s 127 tok  [('get_weather', {'city': 'Hamburg', 'day': 'heute', 'unit': 'celsius'}), ('get_weather', 
+[qwen4-compact r0] t06  OK  12.5s 373 tok  217,20 Franken × 1,0656 = **231,45 Euro** (genau: 231,44832). Und das Wetter: Morgen in Tr
+[qwen4-compact r1] m01  OK  27.9s 1078 tok  erwartet 4571, bekommen 4571
+[qwen4-compact r1] m02  NEIN 709.2s 16384 tok  keine Zahl: None
+[qwen4-compact r1] m03  OK  22.9s 1221 tok  erwartet 1430, bekommen 1430
+[qwen4-compact r1] m04  OK  23.9s 1415 tok  erwartet 213, bekommen 213
+[qwen4-compact r1] m05  OK  6.4s 343 tok  erwartet 91/216, bekommen 91/216
+[qwen4-compact r1] m06  OK  27.0s 1468 tok  erwartet 36, bekommen 36
+[qwen4-compact r1] m07  NEIN 102.9s 6014 tok  erwartet 649, bekommen 9
+[qwen4-compact r1] m08  NEIN 335.4s 12482 tok  erwartet 35429/100, bekommen 540.79
+[qwen4-compact r1] m09  NEIN 22.1s 873 tok  erwartet 505, bekommen 495
+[qwen4-compact r1] m10  OK  15.0s 531 tok  erwartet 45/2, bekommen 22,5
+[qwen4-compact r1] m11  OK  13.9s 434 tok  erwartet 126, bekommen 126
+[qwen4-compact r1] m12  NEIN 351.6s 13471 tok  erwartet 76127, bekommen 75431
+[qwen4-compact r1] m13  OK  10.3s 491 tok  erwartet '11:25', bekommen '11:25'
+[qwen4-compact r1] m14  OK  13.5s 577 tok  erwartet 147/10, bekommen 14.7
+[qwen4-compact r1] m15  NEIN 269.6s 13072 tok  erwartet 494, bekommen 442
+[qwen4-compact r1] l01  NEIN 39.4s 2013 tok  erwartet 'SRSR', bekommen 'SRSS'
+[qwen4-compact r1] l02  OK  17.4s 964 tok  erwartet 'Clara,Anna,Emma,David,Ben', bekommen 'Clara,Anna,Emma,David,Ben'
+[qwen4-compact r1] l03  OK  23.0s 1212 tok  erwartet 'Italiener', bekommen 'Italiener'
+[qwen4-compact r1] c01  OK  6.7s 403 tok  alle Tests bestanden
+[qwen4-compact r1] c02  NEIN 15.8s 808 tok  SyntaxError: closing parenthesis ')' does not match opening parenthesis '['
+[qwen4-compact r1] c03  OK  291.7s 13576 tok  alle Tests bestanden
+[qwen4-compact r1] c04  OK  45.9s 2515 tok  alle Tests bestanden
+[qwen4-compact r1] c05  NEIN 40.5s 2022 tok  SyntaxError: closing parenthesis ')' does not match opening parenthesis '['
+[qwen4-compact r1] c06  NEIN 280.6s 12563 tok  IndexError: list index out of range
+[qwen4-compact r1] c07  NEIN 107.5s 5502 tok  ValueError: Unbekanntes Zeichen '*' an Position 6.
+[qwen4-compact r1] c08  OK  177.5s 8945 tok  alle Tests bestanden
+[qwen4-compact r1] c09  OK  78.1s 3930 tok  alle Tests bestanden
+[qwen4-compact r1] c10  NEIN 215.4s 10887 tok  SyntaxError: closing parenthesis ')' does not match opening parenthesis '['
+[qwen4-compact r1] c11  OK  281.0s 12645 tok  alle Tests bestanden
+[qwen4-compact r1] c12  NEIN 249.2s 12891 tok  ValueError: invalid literal for int() with base 10: ''
+[qwen4-compact r1] i01  OK  6.9s 304 tok  3 Sätze, Enden ['!', '!', '!'], Rest ''
+[qwen4-compact r1] i02  OK  3.2s 153 tok  {"titel": "Beethovens 9. Sinfonie", "jahr": 1824, "tags": ["klassisch", "Chor", "Freude"]}
+[qwen4-compact r1] i03  OK  6.6s 330 tok  ['Amsterdam', 'Berlin', 'Bern', 'Brüssel', 'Budapest']
+[qwen4-compact r1] i04  OK  227.5s 12364 tok  Anfangsbuchstaben 'TRIER'
+[qwen4-compact r1] i05  NEIN 20.4s 1124 tok  38 Wörter, klein=False
+[qwen4-compact r1] i06  NEIN 264.9s 12321 tok  {'a': 3, 'e': 3, 'i': 3, 'o': 2, 'u': 2}
+[qwen4-compact r1] i07  OK  6.6s 392 tok  Kopf ['Land', 'Hauptstadt', 'Einwohner']
+[qwen4-compact r1] i08  OK  31.8s 1936 tok  188 Zeichen
+[qwen4-compact r1] t01  OK  2.3s 74 tok  [('get_weather', {'city': 'Trier', 'day': 'morgen', 'unit': 'fahrenheit'})]
+[qwen4-compact r1] t02  OK  2.1s 65 tok  [('convert_currency', {'from': 'CHF', 'to': 'EUR', 'amount': 250})]
+[qwen4-compact r1] t03  NEIN 3.4s 132 tok  [('create_event', {'title': 'Rücksprache Gutachten', 'date': '2027-02-03', 'start': '13:30
+[qwen4-compact r1] t04  OK  1.3s 17 tok  calls=[], text='391'
+[qwen4-compact r1] t05  OK  2.9s 110 tok  [('get_weather', {'city': 'Hamburg', 'day': 'heute', 'unit': 'celsius'}), ('get_weather', 
+[qwen4-compact r1] t06  OK  6.4s 288 tok  217,20 Franken × 1,0656 = **231,45 €** (genau: 231,45264 €). Das Wetter in Trier morgen: R

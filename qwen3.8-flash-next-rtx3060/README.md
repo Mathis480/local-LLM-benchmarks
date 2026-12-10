@@ -73,10 +73,51 @@ one fact hidden at 10 / 50 / 90 % depth, question at the end, thinking off. Deco
 
 A needle test only shows that one fact can be retrieved; it says little about reasoning over long input.
 
+## GPU power limit (runs 09–11, 2026-12-10)
+
+Why: the box is a small DeskMeet X600 case and the 3060 at 170 W heats everything else (CPU, RAM).
+Limit set with `nvidia-smi -pl <W>`; IQ2_XS, 262k, `--kv-resident 32768`, engine 0.1.73, driver 580.196.07,
+all cold. GPU telemetry sampled every 2 s during the run (`gpu-telemetry.csv`; only samples above 20 W
+counted). Run 09 was recorded without telemetry; at its end the GPU read 84 °C.
+
+| Run | Limit | Decode short | Decode 4k | Decode 16k | Prefill 4k | Prefill 16k | Max GPU °C | Avg GPU W | Max fan % | Sanity |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 09 | 170 W (default) | 52.5 | 49.2 | 47.1 | 968 | 905 | – | – | – | 12/12 |
+| 10 | 130 W | 45.7 | 46.8 | 41.7 | 819 | 792 | 83 | 105 | 88 | 12/12 |
+| 11 | 150 W | 56.6 | 49.4 | 54.3 | 978 | 935 | 87 | 135 | 91 | 12/12 |
+
+- **130 W costs real speed:** prefill −12 to −15 % with tight min–max ranges, decode −5 to −13 %.
+- **150 W shows no loss** against 170 W; its decode numbers are even higher, which is within the run-to-run
+  spread of a cold engine (16k decode ranges 45.5–52.4 at 170 W and 46.1–60.1 at 150 W), not a gain.
+- **The GPU temperature hardly moves:** the card's fan curve targets a temperature, so a lower limit shows up as
+  less fan and less heat in the case, not as a cooler GPU.
+
+## CPU Eco Mode (runs 12–13, 2026-12-10)
+
+Same case reason as above: the DeskMeet X600 is rated by ASRock for 65 W CPUs, the 7600X is a 105 W part.
+GPU at 150 W, otherwise identical to run 11. Eco Mode was set by hand in the BIOS (PPT 88 W, TDC 75 A,
+EDC 150 A, AMD's 65 W values); the actual package power was not measured. CPU and GPU telemetry every 2 s
+([`tools/telemetry.sh`](tools/telemetry.sh), `telemetry.csv`, samples with GPU above 20 W);
+both runs made with [`tools/coldbench.sh`](tools/coldbench.sh). CPU cooler: Thermalright AXP90-X47 Full (47 mm).
+
+| Run | CPU | Decode short | Decode 4k | Decode 16k | Prefill 4k | Prefill 16k | CPU Tctl avg / max °C | CPU busy % | CPU GHz | GPU °C | GPU W | Sanity |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 12 | default (105 W TDP, 142 W PPT) | 46.9 | 46.9 | 48.1 | 916 | 992 | 84 / 91 | 32 | 4.80 | 79 | 126 | 12/12 |
+| 13 | Eco 65 W (88 W PPT) | 51.1 | 43.6 | 46.4 | 868 | 834 | 83 / 88 | 30 | 4.68 | 80 | 134 | 12/12 |
+
+- **The CPU does take part:** about 30 % busy (roughly two of six cores) at ~84 °C during inference.
+- **Eco Mode changes little here:** decode is within the run-to-run spread; prefill is 5–16 % lower in run 13,
+  which needs a repeat before reading it as a real cost. The CPU runs only ~1–3 °C cooler, because two busy
+  cores stay below the 88 W limit anyway.
+- **Run-to-run spread is large:** run 12 repeats run 11's settings and decoded short prompts at 46.9 instead of
+  56.6 tok/s. Single runs only support big differences, not 5 % ones.
+- With Eco Mode, a 30 s all-core load (not stored) held Tctl at 90 °C at ~4.9 GHz: under full load the small
+  cooler, not the power limit, sets the clock.
+
 ## Engine flags
 
 All runs: `--expert-cache auto --prefill auto --spec 4 --spec-min-p 0.5 --mtp <mtp/rt> --kv int8 --vision`,
-plus `--max-context` as listed and, for runs 06–08, `--kv-resident 32768`. The bench report itself records
+plus `--max-context` as listed and, for runs 06–13, `--kv-resident 32768`. The bench report itself records
 "engine options are not exposed" because the server was already running, so they are listed here.
 
 ## Method
@@ -84,7 +125,10 @@ plus `--max-context` as listed and, for runs 06–08, `--kv-resident 32768`. The
 - Engine started on demand via systemd socket activation; for each cold run the engine was stopped,
   woken by one `/v1/models` request, then benchmarked immediately.
 - Variants were set through environment variables in the service's env file ([`tools/variant.sh`](tools/variant.sh)).
-- [`tools/collect.py`](tools/collect.py) copies the runs and strips local paths/addresses.
+- [`tools/collect.py`](tools/collect.py) copies the runs and strips local paths/addresses;
+  [`tools/collect_powerlimit.py`](tools/collect_powerlimit.py) does the same for runs 09–11,
+  [`tools/collect_cpueco.py`](tools/collect_cpueco.py) for runs 12–13.
+- Runs 09–11 have no `bench.log` (the console output was not saved); their numbers come from Strata's `README.md`.
 - Each run folder holds Strata's `README.md`, `results.json`, `config.json`, `outputs.jsonl`, `provenance/`
   and the console log `bench.log`.
 
